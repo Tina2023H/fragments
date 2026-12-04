@@ -1,7 +1,7 @@
 +++
-date = '2026-07-18T12:27:40+01:00'
+date = '2026-12-04T12:27:40+01:00'
 draft = false
-title = 'My Second Post'
+title = 'Symbolic Regression'
 +++
 # Symbolic Regression
 If you haven't hear about symbolic regression(SR). In this blog, you will learn something about it. SR is a method to find the underlying mathematical expressions of observed data. It has been widely used in chemistry, physical , biology etc.

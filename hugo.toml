@@ -1,6 +1,6 @@
 baseURL = 'https://tina2023h.github.io/fragments/'
 languageCode = 'en-us'
-title = "Tina's notes"
+title = " "
 theme = 'blowfish'
 
 [markup.goldmark.renderer]
