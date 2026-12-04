@@ -1,10 +1,10 @@
 +++
 date = '2026-07-18T12:27:40+01:00'
-draft = true
+draft = false
 title = 'My Second Post'
 +++
-# Symbolic regression
-If you haven't hear about symbolic regression(SR). In this blog, you will learn SR. SR is a method to find the underlying mathematical expressions of observed data. It has been widely used in chemistry, physical , biology etc.
+# Symbolic Regression
+If you haven't hear about symbolic regression(SR). In this blog, you will learn something about it. SR is a method to find the underlying mathematical expressions of observed data. It has been widely used in chemistry, physical , biology etc.
 
 In the literature, there are a bunch of studies about SR. The core idea is viewing SR as a combination and optimization process. It typically contains two stages. The first stage is to find the skeleton of the expression, this can be random or without prior. Secondly, optimize the constants within the expression based on the goodness. The goodness is how close the expression can fit the data. Thus, mean square error or relative L2 error is usually used as the fitness metric.
 
